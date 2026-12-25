@@ -10,7 +10,7 @@ esp_w = toll +  27.5 ;
 esp_l = toll +  40.5 ;
 esp_h = toll +  17.5 ;
 
-cam_d = 10.5;
+cam_d = 8.5;
 cam_w = toll + 10;
 cam_h = 2.2;
 cam_ox = 10;
@@ -228,6 +228,7 @@ module lid1(){
        
     // cam cutout
         translate([cam_ox,cam_oy,-1])cylinder(d=cam_d,h=lid_h+wall_th+2, $fn=50);
+        translate([cam_ox-4.5,cam_oy-4.5,-1]) cube([9, 9, lid_h+wall_th+0]);
     
     // led cutout
         hull(){
@@ -251,12 +252,12 @@ module lid1(){
 
     }
 
-    // cam support
-    difference() {
-        translate([cam_ox-cam_w/2-wall_th,cam_oy-cam_w/2-wall_th,cam_h])cube([cam_w+2*wall_th, cam_w+2*wall_th, lid_h+wall_th-cam_h-0.1]);
-        translate([cam_ox,cam_oy,1])cylinder(d=cam_d,h=lid_h+wall_th+2,$fn=50);
+    // cam support !!
+    //difference() {
+        //translate([cam_ox-cam_w/2-wall_th,cam_oy-cam_w/2-wall_th,cam_h])cube([cam_w+2*wall_th, cam_w+2*wall_th, lid_h+wall_th-cam_h-0.1]);
+        //translate([cam_ox,cam_oy,1])cylinder(d=cam_d,h=lid_h+wall_th+2,$fn=50);
         
-    }
+    //}
 
 
 
